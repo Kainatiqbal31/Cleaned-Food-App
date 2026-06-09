@@ -1,0 +1,81 @@
+# Gradle
+.gradle/
+/build/
+
+# Local configuration files
+local.properties
+
+# Log files
+*.log
+
+# Android Studio
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# Build output
+**/build/
+
+# Generated files
+*.apk
+*.ap_
+*.aab
+*.dex
+*.class
+*.jar
+*.war
+*.ear
+*.keystore
+
+# Android specific
+captures/
+.externalNativeBuild/
+.cxx/
+
+# IntelliJ
+out/
+
+# Misc
+.DS_Store
+*/.DS_Store
+*.swp
+*.swo
+
+# Crashlytics
+crashlytics.properties
+
+# Keystore files
+*.jks
+*.keystore
+
+# NDK
+obj/
+
+# Kotlin
+*.kotlin_module
+
+# JetBrains Rider
+.idea/
+*.sln.iml
+
+# Google Services
+google-services.json
+
+# Flutter/Dart
+.flutter-plugins
+.packages
+.pub-cache/
+.pub/
+build/
+
+iOS/Flutter/Flutter.framework
+
+# Android Jetpack Compose metadata
+*.jar
+
+# Gradle wrapper
+gradle/wrapper/gradle-wrapper.jar
+
+# Ignore IDE project files if any
+.vscode/
